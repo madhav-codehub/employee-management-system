@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: employee-mangement-system
+
+  datasource:
+    url: jdbc:mysql://ems.cafiokwse7qv.us-east-1.rds.amazonaws.com:3306/ems_db
+    username: admin
+    password: Madhav526
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    database: mysql
+    database-platform: org.hibernate.dialect.MySQLDialect
+    properties:
+      hibernate:
+        format_sql: true
